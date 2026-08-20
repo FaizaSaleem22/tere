@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap');
+.logo {
+    font-size: 65.26px;
+    color: #75BF7A;
+    font-family: "Didact Gothic", sans-serif;
+}
+.helpBtn {
+    background-color: #75BF7A;
+}
+.helpBtn:hover {
+    background-color: #75BF7A;
+}
+.one h1 {
+    font-size: 60.73px;
+}
+.one p, .three p, .four p {
+    color: #9E9DA2;
+    line-height: 28px;
+}
+.downloadBtn {
+    padding: 11px 25px;
+}
+.downloadBtn2 {
+    padding: 13px 29px;
+}
+.two {
+    background-color: #75BF7A;
+    
+}
+.two p {
+    line-height: 28px;
+}
+
+input::placeholder {
+    color: #DADADA;
+    font-weight: 600;
+    font-size: 20px;
+}
+.green {
+    color: #75BF7A;
+}
+.three h1 {
+    font-size: 46.39px;
+    font-weight: 800;
+}
+.h11 {
+    background-image: url(images/Group.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
+    color: #75BF7A;
+}
+.h12 {
+    background-image: url(images/Group.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: contain;
+    color: #75BF7A;
+}
+.h13 {
+     background-image: url(images/Group.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: contain;
+    color: #75BF7A;
+}
+.h14 {
+    background-image: url(images/Group.svg);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: contain;
+    color: #75BF7A;
+}
+.big {
+    font-size: 88px;
+    
+}
+/* .five {
+    background-image: url(images/Group\ 3693.svg);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+ .mobile {
+    top: 2700px;
+    z-index: 1;
+    left: 500px;
+ }
+ .six {
+    z-index: 2;
+ }
+ .Height {
+    min-height: 3300px;
+ }
