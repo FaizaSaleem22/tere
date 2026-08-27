@@ -75,20 +75,59 @@ input::placeholder {
     font-size: 88px;
     
 }
-/* .five {
-    background-image: url(images/Group\ 3693.svg);
-    background-position: right;
-    background-repeat: no-repeat;
-    background-size: cover;
-} */
  .mobile {
     top: 2700px;
     z-index: 1;
     left: 500px;
- }
+}
  .six {
     z-index: 2;
- }
+}
  .Height {
     min-height: 3300px;
- }
+}
+
+/* media */
+@media only screen and (max-width: 1389px) {
+    .downloadBtn2 {
+        padding: 10px 60px;
+    }
+}
+@media only screen and (max-width: 1199px) {
+    .mobile {
+        top: 3220px;
+        left: 300px;
+    }
+     .downloadBtn2 {
+        padding: 10px 20px;
+    }
+   
+}
+@media only screen and (max-width: 991px) {
+       .circle {
+        width: 100%;
+        padding-top: 180px;
+       }
+       .circleP {
+        max-width: 400px;
+       }
+     
+}
+@media only screen and (max-width: 767px) {
+    .circle {
+        width: 400px;
+        padding-top: 40px;
+       }
+       .mobileCircle {
+        top: 0px;
+        right: 50px;
+        bottom: 0px;
+       }      
+       .h11 {
+        background-position: left;
+       }
+       .h13 {
+        background-position: left;
+
+       }
+}
